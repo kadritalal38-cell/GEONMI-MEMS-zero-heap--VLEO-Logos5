@@ -19,10 +19,6 @@
 
 
 GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software framework architected to optimize operational endurance and mitigate systemic degradation factors inherent to commercial space assets. By integrating high-reliability real-time embedded architectures with robust supervisory safety logic, this framework enables deployed space assets to achieve autonomous structural passivation and continuous environmental adaptation, significantly extending commercial mission lifespans beyond conventional orbital limits.
----
-> **Project Scope & Architecture:** This repository provides a deterministic, zero-heap `C++17` **Digital Physics & Structural Health Monitoring (SHM) model** specifically engineered to simulate and protect satellite hull alloys (featuring Cerium Oxide shielding) under extreme VLEO environmental stressors. It is designed as a lightweight, flight-ready embedded software module rather than a full-scale Attitude and Orbit Control System (AOCS), focusing strictly on computational integrity, real-time thermal/erosion estimation, and fail-safe boundary protection.
-
----
 
 ## . Automated 500Hz SIL Verification & Physical Endurance Audits
 
