@@ -52,7 +52,7 @@ In the second phase, the Black-Box test parameters were deliberately altered to 
 
 
 ---
-## 2. Stress and Adversarial Auditing Beyond the Baseline (GEONMI-VLEO-BEYOND-NASA-124)
+### 2. Stress and Adversarial Auditing Beyond the Baseline (GEONMI-VLEO-BEYOND-NASA-124)
 
 Verification Scope: Software-in-the-Loop (SIL) benchmarking against NASA NPR 7150.2D (Class A), NASA-STD-8739.8, NASA’s "Power of Ten" rules, and ECSS-Q-ST-80C.
 
@@ -67,7 +67,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 <img width="720" height="1239" alt="Screenshot_٢٠٢٦١٢١٨-٢١٠٣٢٦_Chrome" src="https://github.com/user-attachments/assets/1b9b597c-2d81-4fc3-969d-46667320f5d5" />
 ---
 
-## 3. Full 5-Gate Aerospace Standard Verification (`GEONMI-VLEO-CERT-113`)
+### 3. Full 5-Gate Aerospace Standard Verification (`GEONMI-VLEO-CERT-113`)
 * **Binary Footprint:** **6,693 Bytes** (`Text: 5901 B` | `Data: 744 B` | `BSS: 48 B` | `Heap Calls: 0`).
 * **Verification Scope:** Automated 5-gate verification covering **NASA SWE-135** (Clang Static Code Analysis), **ECSS-E-ST-10-04C / NASA-HDBK-4002A** (Atomic Oxygen erosion & ESD protection), **ECSS-Q-ST-80C** (2,000 SEU bit-flips & FDIR latch recovery), and **NASA Power of Ten / MISRA C++**.
 * **Result:** **CERTIFIED PASS (`ALL 5 AEROSPACE VERIFICATION GATES VERIFIED`)**.
@@ -84,7 +84,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 <img width="718" height="1146" alt="Screenshot_٢٠٢٦١٢١٧-١٤٤٨٥٥_Chrome" src="https://github.com/user-attachments/assets/5cb76b1b-09d5-442a-b0a5-41e439c50642" />
 
 ---
-## 4. Cosmic Radiation & SEU Fault Injection Audit (`GEONMI-VLEO-RAD-58`)
+### 4. Cosmic Radiation & SEU Fault Injection Audit (`GEONMI-VLEO-RAD-58`)
 * **Binary Footprint:** **6,704 Bytes** (`Text: 6088 B` | `Data: 608 B` | `BSS: 8 B` | `Heap Calls: 0`).
 * **Verification Scope:** Continuous cosmic radiation stress test injecting **2,000 Single Event Upset (SEU) bit-flips** across **478,641 telemetry write cycles** under active `AddressSanitizer` and `UndefinedBehaviorSanitizer` instrumentation.
 * **Result:** **GENUINE PASS (`SURVIVED COSMIC RADIATION & SEU INJECTION`)**.
@@ -97,7 +97,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 
 ----
 
-## 5. Reverse & Adversarial Stress Audit ( Report ID: GEONMI-VLEO-REV-47 )
+### 5. Reverse & Adversarial Stress Audit ( Report ID: GEONMI-VLEO-REV-47 )
 
 - **SIL Scope:** Adversarial fuzzing and fault-injection stress audit executing **1,000,000 stochastic input cycles** alongside `NaN`/`±Infinity` sensor corruption and extreme physical boundary inversions (`-273.15 °C`, `-1e20` flux) under active `AddressSanitizer (ASan)` and `UndefinedBehaviorSanitizer (UBSan)`.
 - **Clean Footprint:** **4,391 Bytes** ( Text: 3775 B | Data: 608 B | BSS: 8 B ), Zero-Heap C++17 (`0` dynamic heap calls verified).
@@ -108,7 +108,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 <img width="720" height="1030" alt="Screenshot_٢٠٢٦١٢١٥-٢١٥٤٠٠_Chrome" src="https://github.com/user-attachments/assets/d90e5cb7-508d-4717-89de-9406e849c0a4" />
 
 ---
-## 6. Multi-Mass Atomic Oxygen & Drag Stress Audit (`GEONMI-VLEO-PHYS-43`)
+### 6. Multi-Mass Atomic Oxygen & Drag Stress Audit (`GEONMI-VLEO-PHYS-43`)
 * **Binary Footprint:** **4,122 Bytes** (`Text: 3490 B` | `Data: 620 B` | `BSS: 12 B` | `Heap Calls: 0`).
 * **Verification Scope:** Multi-mass orbital simulation verifying cerium oxide shielding ablation and thermal stability across varying spacecraft mass profiles under extreme VLEO atmospheric drag.
 * **Result:** **PASS** — Deterministic physics convergence with zero memory allocation.
@@ -120,7 +120,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 
 
 ---
-## 7. Extended Orbital Decay & Thermal Equilibrium Benchmark (`GEONMI-VLEO-PHYS-45`)
+### 7. Extended Orbital Decay & Thermal Equilibrium Benchmark (`GEONMI-VLEO-PHYS-45`)
 * **Binary Footprint:** **4,880 Bytes** (`Text: 4240 B` | `Data: 620 B` | `BSS: 20 B` | `Heap Calls: 0`).
 * **Verification Scope:** Long-duration VLEO aerodynamic heating and real-time shield recession verification under high solar flux conditions.
 * **Result:** **PASS** — Verified continuous thermodynamic equilibrium within strict sub-5KB footprint.
@@ -134,7 +134,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 
 ---
 
-## 8. Automated SIL Verification: Ultra-Lightweight Physics Equilibrium Core (`VLEO-PHYS-22`)
+### 8. Automated SIL Verification: Ultra-Lightweight Physics Equilibrium Core (`VLEO-PHYS-22`)
 * **Binary Footprint:** **1,769 Bytes** (`Text: 1217 B` | `Data: 544 B` | `BSS: 8 B` | `Heap Calls: 0`).
 * **Verification Scope:** Minimalist core benchmark verifying real-time cerium oxide shielding ablation and continuous thermodynamic equilibrium under extreme VLEO drag.
 * **Result:** **PASS** — Sub-2KB deterministic execution suitable for constrained radiation-hardened microcontrollers.
