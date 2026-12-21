@@ -1,4 +1,4 @@
-<a href="https://zenodo.org"><img src="https://zenodo.org" alt="DOI"></a>
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25499518.svg)](https://doi.org/10.5281/zenodo.25499518)
 
 # GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 
