@@ -11,8 +11,12 @@
 ![Use](https://shields.io)
 
 </div>
+---
 
-<img width="1307" height="732" alt="image_1e1bcc81" src="https://github.com/user-attachments/assets/bdf697d1-512b-4a09-aeb8-5a688a99b890" />
+<img width="1344" height="756" alt="image_73a79d8b" src="https://github.com/user-attachments/assets/7e1547df-7fa7-4d63-8954-3fe1ce5c9ce1" />
+
+
+---
 
 
  ### Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity
