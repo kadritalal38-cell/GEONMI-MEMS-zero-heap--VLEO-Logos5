@@ -1,5 +1,4 @@
-[![DOI](https://zenodo.org)](https://doi.org)
-
+<a href="https://zenodo.org"><img src="https://zenodo.org" alt="DOI"></a>
 
 # GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 
